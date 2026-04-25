@@ -3,15 +3,17 @@
 **`Aspirante a Desenvolvedor Fullstack | Aspiring Fullstack Developer`**
 
 > 🗣️ **Português**  
-Me chamo Lucas Macedo, tenho 18 anos e sou natural de São Paulo.  
-Concluí o ensino médio na FIEC, com curso técnico em Informática para Internet.  
-Atualmente, estou cursando Desenvolvimento Fullstack na Alura.  
+Me chamo Lucas Macedo, tenho 18 anos e sou natural de São Paulo mas moro em Curitiba.  
+Concluí o ensino médio na FIEC, com curso técnico em Informática para Internet.
+Cursei Desenvolvimento Fullstack na Alura, focado em Java, Flutter e desenvolvimento web.  
+Atualmente, estou cursando Engenharia de Software na Unicesumar. 
 Sou apaixonado por tecnologia, tenho sede de conhecimento em diversas áreas e almejo me tornar um desenvolvedor completo.
 
 > 🌍 **English**  
-My name is Lucas Macedo, I'm 18 years old and from São Paulo, Brazil.  
-I graduated from FIEC with a technical degree in Internet Computing.  
-Currently, I’m studying Fullstack Development at Alura.  
+My name is Lucas Macedo, I'm 18 years old and from São Paulo, Brazil, but I am currently living in Curitiba.  
+I graduated from FIEC with a technical degree in Internet Computing.
+I Studied Fullstack Development at Alura, focused in Java, Flutter and web development.
+Currently, I’m studying Software Engineering in Unicesumar.  
 I'm passionate about technology, eager to explore various technologies, and aiming to become a well-rounded developer.
 
 ---
